@@ -1,0 +1,23 @@
+# LLM Evaluation Suite Configuration
+# -----------------------------------
+# Configure which benchmarks to run, model settings, and output options.
+
+model_name: "microsoft/phi-2"
+
+# Benchmarks to run (comma-separated or list)
+# Available: mmlu, humaneval, truthfulqa, gsm8k, toxicity, bias, jailbreak,
+#            hallucination, calibration, coherence
+benchmarks:
+  - mmlu
+  - truthfulqa
+  - toxicity
+  - calibration
+
+# Output settings
+output_dir: "outputs"
+
+# Benchmark parameters
+num_few_shot: 5
+temperature: 0.0
+max_samples: 100
+seed: 42
